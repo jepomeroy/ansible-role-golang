@@ -4,6 +4,24 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.20.0] - 2026-12-12
+
+### Changes
+
+- feat: add Go version checksums (#61)
+- docs: update CHANGELOG for 0.19.2
+
+## Go SDK Versions
+
+### New Versions Added
+
+
+### Summary
+
+- **New versions**: 6
+- **Updated versions**: 0
+
+
 ## [0.19.2] - 2026-12-05
 
 ### Changes
