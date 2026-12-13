@@ -60,15 +60,18 @@ jobs:
         ansible-version:
           - max
         molecule-scenario:
-          - rocky
+          - rocky-min
+          - rocky-max
           - debian-max
           - debian-min
           - default
           - ubuntu-min
           - ubuntu-max
           - ubuntu-default-go-eol
-          - fedora
-          - opensuse
+          - fedora-min
+          - fedora-max
+          - opensuse-min
+          - opensuse-max
         include:
           - architecture: arm
             ansible-version: max

@@ -8,7 +8,7 @@ driver:
 role_name_check: 2
 
 platforms:
-  - name: ansible-role-golang-rocky
+  - name: ansible-role-golang-rocky-min
     image: rockylinux/rockylinux:9
     privileged: true
     command: bash -c "while true; do sleep 10000; done"

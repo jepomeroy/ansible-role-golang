@@ -28,9 +28,9 @@ Role to download and install the [Go language SDK](https://golang.org/).
 |--------|--------------|----------|
 | Debian | Debian | Bookworm (12), Trixie (13) |
 | Debian | Ubuntu | Jammy (22.04), Noble (24.04), Resolute (26.04) |
-| RedHat | Rocky Linux | 9 |
-| RedHat | Fedora | 43 |
-| SUSE | openSUSE | 16.0 |
+| RedHat | Rocky Linux | 9, 10 |
+| RedHat | Fedora | 44, 45 |
+| SUSE | openSUSE Leap | 16.0, 16.1 |
 
 > **Note**: Other versions are likely to work but have not been tested.
 
