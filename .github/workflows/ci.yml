@@ -60,15 +60,18 @@ jobs:
         ansible-version:
           - max
         molecule-scenario:
-          - rocky
+          - rocky-min
+          - rocky-max
           - debian-max
           - debian-min
           - default
           - ubuntu-min
           - ubuntu-max
           - ubuntu-default-go-eol
-          - fedora
-          - opensuse
+          - fedora-min
+          - fedora-max
+          - opensuse-min
+          - opensuse-max
         include:
           - architecture: arm
             ansible-version: max
@@ -88,7 +91,10 @@ jobs:
         id: setup-python
         uses: actions/setup-python@v7
         with:
-          python-version: ${{ vars.python_version }}
+          # ansible-max (ansible-core 2.22+) needs Python >= 3.13; the last entry is the default
+          python-version: |
+            3.13
+            ${{ vars.python_version }}
 
       - name: Install uv
         uses: astral-sh/setup-uv@v10.4.2

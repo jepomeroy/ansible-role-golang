@@ -9,6 +9,7 @@ galaxy_info:
     - name: EL
       versions:
         - "9"
+        - "10"
     - name: Ubuntu
       versions:
         - all
@@ -18,7 +19,7 @@ galaxy_info:
         - trixie
     - name: Fedora
       versions:
-        - "43"
+        - all
     - name: opensuse
       versions:
         - all

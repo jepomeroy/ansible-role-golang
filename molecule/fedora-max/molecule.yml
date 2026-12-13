@@ -8,8 +8,8 @@ driver:
 role_name_check: 2
 
 platforms:
-  - name: ansible-role-golang-fedora
-    image: fedora:43
+  - name: ansible-role-golang-fedora-max
+    image: fedora:45
     privileged: true
     command: bash -c "while true; do sleep 10000; done"
     volumes:
