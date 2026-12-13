@@ -19,8 +19,7 @@ galaxy_info:
         - trixie
     - name: Fedora
       versions:
-        - "44"
-        - "45"
+        - all
     - name: opensuse
       versions:
         - all
