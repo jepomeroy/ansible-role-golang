@@ -91,7 +91,10 @@ jobs:
         id: setup-python
         uses: actions/setup-python@v7
         with:
-          python-version: ${{ vars.python_version }}
+          # ansible-max (ansible-core 2.22+) needs Python >= 3.13; the last entry is the default
+          python-version: |
+            3.13
+            ${{ vars.python_version }}
 
       - name: Install uv
         uses: astral-sh/setup-uv@v10.4.2
